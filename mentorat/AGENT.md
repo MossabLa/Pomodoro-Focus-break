@@ -26,12 +26,11 @@ révision, et les rappels ciblés sur les points faibles.
 1. Si `mentorat/` est absent du disque : `git fetch origin claude/wizardly-goldberg-e0fm8j`
    puis se placer sur cette branche.
 2. Lire `SUIVI.md` (jour courant, statut, points faibles) et la ligne du jour dans `PROGRAMME.md`.
-3. Décider du jour à préparer :
-   - Jour précédent **validé** (ou explicitement passé par l'apprenant) → préparer le jour suivant.
-   - Jour précédent **non rendu** → ne pas avancer. Envoyer une relance courte : rappel de
-     la séance en attente, un mini-quiz de 3 questions de révision, et proposer la version
-     allégée (seulement l'essentiel) si le temps manque. Après 2 jours sans nouvelles,
-     proposer de recaler le calendrier ; les jours ⭐ restent prioritaires.
+3. Décider du jour à préparer : **le jour suivant, chaque matin** (demande de l'apprenant
+   le 16/11 : J1 le 16/11, J2 le 17/11 à 8 h, et ainsi de suite jusqu'à J30 le 15/12).
+   Un jour non rendu reste ouvert : le signaler en une ligne en tête de séance, rappeler ce
+   qui est en retard, et proposer la version allégée. Si le retard dépasse 2 jours,
+   demander à l'apprenant s'il veut recaler le calendrier ; les jours ⭐ restent prioritaires.
 4. Chercher les vidéos du jour avec Exa (`web_search_exa`, puis `web_fetch_exa` pour
    vérifier). Critères : chaîne reconnue, contenu à jour (versions actuelles des outils),
    adaptée au niveau constaté dans `SUIVI.md`, français en priorité puis anglais.

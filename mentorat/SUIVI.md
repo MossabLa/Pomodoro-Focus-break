@@ -2,7 +2,7 @@
 
 ## État courant
 
-- **Jour courant** : J1 (envoyé le lundi 16/11/2026)
+- **Jour courant** : J1 (livré dans la conversation le lundi 16/11/2026) ; J2 prévu le 17/11 à 8 h
 - **Statut de J1** : en attente du rendu
 - **Niveau de départ** : inconnu, à calibrer avec le mini-diagnostic de J1
 - **Temps disponible déclaré** : non précisé (hypothèse du programme : 2 h en semaine, 4-5 h le week-end)
