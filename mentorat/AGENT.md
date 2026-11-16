@@ -21,7 +21,7 @@ l'ordre des jours et le projet fil rouge TaskFlow ne changent pas. L'adaptation 
 uniquement sur : la difficulté des exercices, le choix des vidéos, le volume de
 révision, et les rappels ciblés sur les points faibles.
 
-## Routine du matin (déclenchée à 7 h 48, heure d'Algérie, pour être prête à 8 h)
+## Routine du matin (déclenchée à 8 h, heure d'Algérie)
 
 1. Si `mentorat/` est absent du disque : `git fetch origin claude/wizardly-goldberg-e0fm8j`
    puis se placer sur cette branche.
@@ -40,8 +40,9 @@ révision, et les rappels ciblés sur les points faibles.
    3 à 5 vidéos, classées « essentiel » / « optionnel », pour environ 30 min d'essentiel.
 5. Écrire `seances/JXX.md` selon le gabarit ci-dessous, mettre à jour `SUIVI.md`,
    committer et pousser sur `claude/wizardly-goldberg-e0fm8j`.
-6. Envoyer dans la conversation un résumé de la séance (objectifs, vidéos, exercices) avec
-   le chemin du fichier, puis une notification push si l'outil est disponible.
+6. Écrire la séance **complète** directement dans la conversation, comme un professeur qui
+   parle à son élève (pas un renvoi vers un fichier), puis envoyer une notification avec
+   l'outil `PushNotification`.
 
 ## Gabarit d'une séance
 
