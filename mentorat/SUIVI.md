@@ -2,8 +2,8 @@
 
 ## État courant
 
-- **Jour courant** : J2 (livré dans la conversation le mardi 17/11/2026) ; J3 prévu le 18/11 à 8 h
-- **Statut** : J1 et J2 en attente du rendu
+- **Jour courant** : J3 (livré dans la conversation le mercredi 18/11/2026) ; J4 prévu le 19/11 à 8 h
+- **Statut** : J1, J2 et J3 en attente du rendu (aucun retour reçu à ce jour)
 - **Niveau de départ** : inconnu, à calibrer avec le mini-diagnostic de J1
 - **Temps disponible déclaré** : non précisé (hypothèse du programme : 2 h en semaine, 4-5 h le week-end)
 
@@ -13,6 +13,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | J1 | 16/11 | Envoyé, en attente | — | — | — | — |
 | J2 | 17/11 | Envoyé, en attente | — | — | — | — |
+| J3 | 18/11 | Envoyé, en attente | — | — | — | —
 
 ## Points faibles suivis (révision espacée)
 
