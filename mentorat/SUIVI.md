@@ -13,7 +13,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | J1 | 16/11 | Envoyé, en attente | — | — | — | — |
 | J2 | 17/11 | Envoyé, en attente | — | — | — | — |
-| J3 | 18/11 | Envoyé, en attente | — | — | — | —
+| J3 | 18/11 | Envoyé, en attente | — | — | — | — |
 
 ## Points faibles suivis (révision espacée)
 
