@@ -2,8 +2,8 @@
 
 ## État courant
 
-- **Jour courant** : J4 (livré dans la conversation le jeudi 19/11/2026) ; J5 prévu le 20/11
-- **Statut** : J1 à J4 en attente du rendu (aucun retour reçu) ; recalage du calendrier proposé le 19/11, sans réponse
+- **Jour courant** : J5 (livré dans la conversation le vendredi 20/11/2026) ; J6 prévu le 21/11
+- **Statut** : J1 à J5 en attente du rendu (aucun retour reçu) ; recalage du calendrier proposé le 19/11 et le 20/11, sans réponse
 - **Niveau de départ** : inconnu, à calibrer avec le mini-diagnostic de J1
 - **Temps disponible déclaré** : non précisé (hypothèse du programme : 2 h en semaine, 4-5 h le week-end)
 
@@ -15,6 +15,7 @@
 | J2 | 17/11 | Envoyé, en attente | — | — | — | — |
 | J3 | 18/11 | Envoyé, en attente | — | — | — | — |
 | J4 | 19/11 | Envoyé, en attente | — | — | — | — |
+| J5 | 20/11 | Envoyé, en attente | — | — | — | — |
 
 ## Points faibles suivis (révision espacée)
 
