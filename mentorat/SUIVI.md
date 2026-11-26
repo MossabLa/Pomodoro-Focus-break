@@ -2,8 +2,8 @@
 
 ## État courant
 
-- **Jour courant** : J10 (livré dans la conversation le mercredi 25/11/2026) ; J11 prévu le 26/11
-- **Statut** : J1 à J10 et évaluation n° 1 en attente du rendu (aucun retour reçu depuis le 16/11) ; recalage ou pause proposés du 19 au 22/11, sans réponse : le calendrier initial est maintenu
+- **Jour courant** : J11 (livré dans la conversation le jeudi 26/11/2026) ; J12 prévu le 27/11
+- **Statut** : J1 à J11 et évaluation n° 1 en attente du rendu (aucun retour reçu depuis le 16/11) ; recalage ou pause proposés du 19 au 22/11, sans réponse : le calendrier initial est maintenu
 - **Niveau de départ** : inconnu, à calibrer avec le mini-diagnostic de J1
 - **Temps disponible déclaré** : non précisé (hypothèse du programme : 2 h en semaine, 4-5 h le week-end)
 
@@ -21,6 +21,7 @@
 | J8 | 23/11 | Envoyé, en attente | — | — | — | — |
 | J9 | 24/11 | Envoyé, en attente | — | — | — | — |
 | J10 | 25/11 | Envoyé, en attente | — | — | — | — |
+| J11 | 26/11 | Envoyé, en attente | — | — | — | — |
 
 ## Points faibles suivis (révision espacée)
 
