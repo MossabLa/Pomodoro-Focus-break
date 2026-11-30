@@ -2,8 +2,8 @@
 
 ## État courant
 
-- **Jour courant** : J14 (livré dans la conversation le dimanche 29/11/2026, avec l'évaluation n° 2) ; J15 prévu le 30/11
-- **Statut** : J1 à J14 et évaluations n° 1 et n° 2 en attente du rendu (aucun retour reçu depuis le 16/11) ; recalage ou pause proposés du 19 au 22/11, sans réponse : le calendrier initial est maintenu
+- **Jour courant** : J15 (livré dans la conversation le lundi 30/11/2026, début de la semaine 3) ; J16 prévu le 01/12
+- **Statut** : J1 à J15 et évaluations n° 1 et n° 2 en attente du rendu (aucun retour reçu depuis le 16/11) ; recalage ou pause proposés du 19 au 22/11, sans réponse : le calendrier initial est maintenu
 - **Niveau de départ** : inconnu, à calibrer avec le mini-diagnostic de J1
 - **Temps disponible déclaré** : non précisé (hypothèse du programme : 2 h en semaine, 4-5 h le week-end)
 
@@ -25,6 +25,7 @@
 | J12 | 27/11 | Envoyé, en attente | — | — | — | — |
 | J13 | 28/11 | Envoyé, en attente | — | — | — | — |
 | J14 | 29/11 | Envoyé, en attente | — | — | — | — |
+| J15 | 30/11 | Envoyé, en attente | — | — | — | — |
 
 ## Points faibles suivis (révision espacée)
 
