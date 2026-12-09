@@ -2,8 +2,8 @@
 
 ## État courant
 
-- **Jour courant** : J23 (livré dans la conversation le mardi 08/12/2026) ; J24 prévu le 09/12
-- **Statut** : J1 à J23 et évaluations n° 1, n° 2 et n° 3 en attente du rendu (aucun retour reçu depuis le 16/11) ; recalage ou pause proposés du 19 au 22/11, sans réponse : le calendrier initial est maintenu
+- **Jour courant** : J24 (livré dans la conversation le mercredi 09/12/2026) ; J25 prévu le 10/12
+- **Statut** : J1 à J24 et évaluations n° 1, n° 2 et n° 3 en attente du rendu (aucun retour reçu depuis le 16/11) ; recalage ou pause proposés du 19 au 22/11, sans réponse : le calendrier initial est maintenu
 - **Niveau de départ** : inconnu, à calibrer avec le mini-diagnostic de J1
 - **Temps disponible déclaré** : non précisé (hypothèse du programme : 2 h en semaine, 4-5 h le week-end)
 
@@ -34,6 +34,7 @@
 | J21 + Éval. n° 3 | 06/12 | Envoyé, en attente | — | — | — | — |
 | J22 | 07/12 | Envoyé, en attente | — | — | — | — |
 | J23 | 08/12 | Envoyé, en attente | — | — | — | — |
+| J24 | 09/12 | Envoyé, en attente | — | — | — | — |
 
 ## Points faibles suivis (révision espacée)
 
