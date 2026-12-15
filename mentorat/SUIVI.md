@@ -2,8 +2,8 @@
 
 ## État courant
 
-- **Jour courant** : J29 (livré dans la conversation le lundi 14/12/2026) ; J30 prévu le 15/12
-- **Statut** : J1 à J29 et évaluations n° 1 à n° 4 en attente du rendu (aucun retour reçu depuis le 16/11) ; recalage ou pause proposés du 19 au 22/11, sans réponse : le calendrier initial est maintenu
+- **Jour courant** : J30 (livré dans la conversation le mardi 15/12/2026) — programme terminé ; tâche planifiée désactivée après le bilan final
+- **Statut** : J1 à J30, évaluations n° 1 à n° 4 et bilan final en attente du rendu (aucun retour reçu depuis le 16/11) ; recalage ou pause proposés du 19 au 22/11, sans réponse : le calendrier initial est maintenu
 - **Niveau de départ** : inconnu, à calibrer avec le mini-diagnostic de J1
 - **Temps disponible déclaré** : non précisé (hypothèse du programme : 2 h en semaine, 4-5 h le week-end)
 
@@ -40,6 +40,7 @@
 | J27 | 12/12 | Envoyé, en attente | — | — | — | — |
 | J28 | 13/12 | Envoyé + évaluation n° 4, en attente | — | — | — | — |
 | J29 | 14/12 | Envoyé, en attente | — | — | — | — |
+| J30 + bilan final | 15/12 | Envoyé, en attente | — | — | — | — |
 
 ## Points faibles suivis (révision espacée)
 
@@ -53,4 +54,4 @@ Aucun pour l'instant.
 | n° 2 — PostgreSQL, Prisma | J14 | Envoyée le 29/11, en attente | — |
 | n° 3 — NestJS | J21 | — | — |
 | n° 4 — React, Tailwind, intégration | J28 | — | — |
-| Bilan final | J30 | — | — |
+| Bilan final | J30 | — | Livré le 15/12 sans aucun rendu reçu : aucune note ni compétence évaluable. Suite proposée : reprise au rythme réel (recommandée), parcours resserré, projet d'abord, ou pause |
