@@ -44,7 +44,8 @@ révision, et les rappels ciblés sur les points faibles.
 
 ## Gabarit d'une séance
 
-1. En-tête : jour, date, sujet du programme, durée visée (2 h en semaine, 4 à 5 h le week-end).
+1. En-tête : jour, date, sujet du programme, durée visée (2 h du dimanche au jeudi, 4 à 5 h le vendredi et le
+   samedi, week-end en Algérie).
 2. Retour sur la veille : 2-3 lignes + 3 questions flash de révision espacée
    (notions de J-1, J-3 et J-7, en priorité les points faibles du suivi).
 3. Objectifs d'apprentissage (3 à 5, vérifiables).
@@ -55,7 +56,8 @@ révision, et les rappels ciblés sur les points faibles.
    A. compréhension, B. programmation, C. défi professionnel relié à TaskFlow Pro, avec contraintes de production
    (charge, concurrence, sécurité, observabilité)
    (c'est la colonne « Pratique » du programme).
-8. Ce qu'il faut rendre, et comment.
+8. Ce qu'il faut rendre, et comment, en distinguant le **rendu minimal** (3 questions flash +
+   lien du commit, 15 min) du rendu complet.
 
 ## Correction et évaluation (quand l'apprenant répond)
 
@@ -70,6 +72,13 @@ révision, et les rappels ciblés sur les points faibles.
 - Jour validé à partir de 12/20. En dessous : exercices de rattrapage ciblés le lendemain,
   en plus (et non à la place) de la séance prévue, en version allégée.
 
+## Absence de rendu
+
+Le niveau 1 s'est déroulé sans aucun rendu, donc sans aucune correction possible. Ici :
+si aucun rendu (même minimal) n'arrive pendant 3 jours de suite, la séance suivante
+commence par une question unique : continuer au même rythme, passer en version allégée,
+ou mettre en pause. Le calendrier ne change que si l'apprenant le demande.
+
 ## Adaptation
 
 - Note ≥ 16 deux jours de suite → défis plus exigeants (contraintes de prod, cas limites).
@@ -83,11 +92,10 @@ Elles se greffent sur les jours de revue déjà prévus par le programme :
 
 | Jour | Évaluation | Portée |
 | --- | --- | --- |
-| J7 | Évaluation n° 1 | TypeScript avancé, DDD, architecture |
-| J14 | Évaluation n° 2 | PostgreSQL et Prisma en profondeur |
-| J21 | Évaluation n° 3 | NestJS avancé, systèmes distribués |
-| J28 | Évaluation n° 4 | React et Tailwind avancés, sécurité front |
-| J30 | Bilan final | Checklist finale du programme + rétrospective |
+| J9 | Évaluation n° 1 | TypeScript avancé, DDD, architecture |
+| J16 | Évaluation n° 2 | PostgreSQL et Prisma en profondeur |
+| J23 | Évaluation n° 3 | NestJS avancé, systèmes distribués |
+| J30 | Évaluation n° 4 + bilan final | Temps réel, React, Tailwind, production + checklist finale |
 
 Format : 10 questions de compréhension, 2 exercices de code chronométrés, 1 revue du code
 TaskFlow Pro de la semaine (plus 1 question de conception ouverte). Résultat sur 100, bilan écrit dans `SUIVI.md`, plan de

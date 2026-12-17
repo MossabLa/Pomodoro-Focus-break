@@ -46,10 +46,10 @@
 
 | Évaluation | Jour | Note /100 | Bilan |
 | --- | --- | --- | --- |
-| n° 1 | J7 | — | — |
-| n° 2 | J14 | — | — |
-| n° 3 | J21 | — | — |
-| n° 4 | J28 | — | — |
+| n° 1 | J9 | — | — |
+| n° 2 | J16 | — | — |
+| n° 3 | J23 | — | — |
+| n° 4 | J30 | — | — |
 | Bilan final | J30 | — | — |
 
 ## Points faibles suivis
