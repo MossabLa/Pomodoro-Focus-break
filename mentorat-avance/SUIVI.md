@@ -2,8 +2,8 @@
 
 ## État courant
 
-- **Jour courant** : aucun (J1 prévu le vendredi 18/12/2026 à 8 h, heure d'Algérie)
-- **Statut** : programme créé le 17/12/2026, tâche planifiée active
+- **Jour courant** : J1 (livré dans la conversation le vendredi 18/12/2026)
+- **Statut** : J1 envoyé, en attente du rendu (diagnostic + socle) ; tâche planifiée active
 - **Niveau de départ** : programme de niveau 1 livré en entier (16/11 → 15/12) mais aucun rendu reçu ; niveau réel à mesurer avec le diagnostic de J1
 - **Temps disponible déclaré** : non précisé (hypothèse : 2 h en semaine, 4-5 h le week-end)
 
@@ -11,7 +11,7 @@
 
 | Jour | Date | Statut | Note /20 | Vidéos vues | Acquis | À renforcer |
 | --- | --- | --- | --- | --- | --- | --- |
-| J1 | 18/12 | À venir | — | — | — | — |
+| J1 | 18/12 | Envoyé, en attente | — | — | — | — |
 | J2 | 19/12 | À venir | — | — | — | — |
 | J3 | 20/12 | À venir | — | — | — | — |
 | J4 | 21/12 | À venir | — | — | — | — |
