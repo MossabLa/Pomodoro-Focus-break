@@ -2,8 +2,8 @@
 
 ## État courant
 
-- **Jour courant** : J3 (livré dans la conversation le dimanche 20/12/2026)
-- **Statut** : J1 et J2 non rendus (2 jours de retard, diagnostic manquant) ; J3 envoyé avec une version allégée proposée ; si rien n'arrive, la séance J4 commence par la question « continuer / allégé / pause » (règle Absence de rendu) ; tâche planifiée active
+- **Jour courant** : J4 (livré dans la conversation le lundi 21/12/2026)
+- **Statut** : J1 à J3 non rendus (3 jours sans rendu) ; règle « Absence de rendu » appliquée en tête de J4 : question continuer / allégé / pause posée le 21/12, sans réponse pour l'instant ; calendrier inchangé ; tâche planifiée active
 - **Niveau de départ** : programme de niveau 1 livré en entier (16/11 → 15/12) mais aucun rendu reçu ; niveau réel à mesurer avec le diagnostic de J1
 - **Temps disponible déclaré** : non précisé (hypothèse : 2 h en semaine, 4-5 h le week-end)
 
@@ -13,8 +13,8 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | J1 | 18/12 | Envoyé, non rendu | — | — | — | — |
 | J2 | 19/12 | Envoyé, non rendu | — | — | — | — |
-| J3 | 20/12 | Envoyé, en attente | — | — | — | — |
-| J4 | 21/12 | À venir | — | — | — | — |
+| J3 | 20/12 | Envoyé, non rendu | — | — | — | — |
+| J4 | 21/12 | Envoyé, en attente | — | — | — | — |
 | J5 | 22/12 | À venir | — | — | — | — |
 | J6 | 23/12 | À venir | — | — | — | — |
 | J7 | 24/12 | À venir | — | — | — | — |
