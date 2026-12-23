@@ -3,7 +3,7 @@
 ## État courant
 
 - **Jour courant** : J6 (livré dans la conversation le mercredi 23/12/2026)
-- **Statut** : J1 à J5 non rendus (5 jours sans rendu) ; question « continuer / allégé / pause » posée le 21/12, rappelée les 22 et 23/12, toujours sans réponse ; calendrier inchangé (même rythme par défaut) ; tâche planifiée active
+- **Statut** : J1 à J5 non rendus ; le 23/12, l'apprenant a répondu « même rythme » à la question « continuer / allégé / pause » : calendrier et format inchangés ; tâche planifiée active
 - **Niveau de départ** : programme de niveau 1 livré en entier (16/11 → 15/12) mais aucun rendu reçu ; niveau réel à mesurer avec le diagnostic de J1
 - **Temps disponible déclaré** : non précisé (hypothèse : 2 h en semaine, 4-5 h le week-end)
 
