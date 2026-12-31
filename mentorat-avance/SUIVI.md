@@ -2,8 +2,8 @@
 
 ## État courant
 
-- **Jour courant** : J13 (livré dans la conversation le mercredi 30/12/2026)
-- **Statut** : J1 à J8 et J10 à J12 non rendus, évaluation n° 1 (J9) sans réponse ; « même rythme » choisi le 23/12 ; question « même rythme / allégé / pause » reposée le 26/12 (sans réponse) puis le 30/12, en attente ; calendrier inchangé ; tâche planifiée active
+- **Jour courant** : J14 (livré dans la conversation le jeudi 31/12/2026)
+- **Statut** : J1 à J8 et J10 à J13 non rendus, évaluation n° 1 (J9) sans réponse ; « même rythme » choisi le 23/12 ; question « même rythme / allégé / pause » reposée le 26/12 (sans réponse) puis le 30/12 (sans réponse) ; calendrier inchangé ; tâche planifiée active
 - **Niveau de départ** : programme de niveau 1 livré en entier (16/11 → 15/12) mais aucun rendu reçu ; niveau réel à mesurer avec le diagnostic de J1
 - **Temps disponible déclaré** : non précisé (hypothèse : 2 h en semaine, 4-5 h le week-end)
 
@@ -23,8 +23,8 @@
 | J10 | 27/12 | Envoyé, non rendu | — | — | — | — |
 | J11 | 28/12 | Envoyé, non rendu | — | — | — | — |
 | J12 | 29/12 | Envoyé, non rendu | — | — | — | — |
-| J13 | 30/12 | Envoyé, en attente | — | — | — | — |
-| J14 | 31/12 | À venir | — | — | — | — |
+| J13 | 30/12 | Envoyé, non rendu | — | — | — | — |
+| J14 | 31/12 | Envoyé, en attente | — | — | — | — |
 | J15 | 01/01 | À venir | — | — | — | — |
 | J16 | 02/01 | À venir | — | — | — | — |
 | J17 | 03/01 | À venir | — | — | — | — |
